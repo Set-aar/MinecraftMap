@@ -179,6 +179,12 @@
     },
     "done": true
   },
+  "sophisticatedbackpacks:recipes/sophisticatedbackpacks/gold_backpack": {
+    "criteria": {
+      "has_iron_backpack": "2026-12-13 13:56:10 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/ladder": {
     "criteria": {
       "has_stick": "2026-12-06 11:55:36 +0300"
@@ -272,6 +278,12 @@
   "minecraft:recipes/food/cake": {
     "criteria": {
       "has_egg": "2026-12-12 08:29:57 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/detector_rail": {
+    "criteria": {
+      "has_rail": "2026-12-13 16:10:42 +0300"
     },
     "done": true
   },
@@ -410,6 +422,12 @@
   "ars_nouveau:recipes/ars_nouveau/gilded_sourcestone_mosaic_slab": {
     "criteria": {
       "has_journal": "2026-12-06 11:44:56 +0300"
+    },
+    "done": true
+  },
+  "grimoireofgaia:recipes/grimoireofgaia/quill": {
+    "criteria": {
+      "has_diamond": "2026-12-13 14:05:21 +0300"
     },
     "done": true
   },
@@ -1067,6 +1085,12 @@
     },
     "done": true
   },
+  "create:recipes/create.palettes/small_calcite_brick_wall_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-13 14:40:33 +0300"
+    },
+    "done": true
+  },
   "mcwtrpdoors:recipes/spruce/spruce_beach_trapdoor": {
     "criteria": {
       "has_logs": "2026-12-06 12:10:04 +0300"
@@ -1229,6 +1253,12 @@
     },
     "done": true
   },
+  "create:recipes/create.palettes/cut_calcite_slab_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-13 14:40:33 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/oak_sign": {
     "criteria": {
       "has_planks": "2026-12-06 12:22:35 +0300"
@@ -1373,6 +1403,12 @@
     },
     "done": true
   },
+  "create:recipes/create.palettes/calcite_pillar_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-13 14:40:33 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/combat/stone_sword": {
     "criteria": {
       "has_cobblestone": "2026-12-06 11:54:39 +0300"
@@ -1493,6 +1529,12 @@
     },
     "done": true
   },
+  "create:recipes/create.palettes/polished_cut_limestone_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-12-13 14:38:09 +0300"
+    },
+    "done": true
+  },
   "mcwlights:recipes/paper_lamp": {
     "criteria": {
       "has_wood": "2026-12-06 11:49:53 +0300"
@@ -1502,6 +1544,12 @@
   "hexcasting:recipes/hexcasting/scroll_paper": {
     "criteria": {
       "has_item": "2026-12-12 08:55:08 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/create.palettes/cut_calcite_wall_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-13 14:40:33 +0300"
     },
     "done": true
   },
@@ -1550,6 +1598,12 @@
   "minecraft:recipes/building_blocks/quartz_bricks_from_quartz_block_stonecutting": {
     "criteria": {
       "has_quartz_block": "2026-12-09 20:04:01 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/create.palettes/small_calcite_brick_stairs_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-13 14:40:33 +0300"
     },
     "done": true
   },
@@ -1773,6 +1827,12 @@
   "ars_nouveau:recipes/ars_nouveau/smooth_sourcestone_stairs": {
     "criteria": {
       "has_journal": "2026-12-06 11:44:56 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/building_blocks/calcite_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-13 14:40:33 +0300"
     },
     "done": true
   },
@@ -2034,6 +2094,12 @@
     },
     "done": true
   },
+  "create:recipes/create.palettes/small_calcite_bricks_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-13 14:40:33 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/jukebox": {
     "criteria": {
       "has_diamond": "2026-12-06 12:02:26 +0300"
@@ -2043,6 +2109,12 @@
   "minecraft:recipes/building_blocks/cracked_stone_bricks": {
     "criteria": {
       "has_stone_bricks": "2026-12-09 18:23:29 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/create.palettes/small_calcite_brick_slab_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-13 14:40:33 +0300"
     },
     "done": true
   },
@@ -2079,6 +2151,12 @@
   "create:recipes/create.palettes/small_tuff_brick_wall_from_stone_types_tuff_stonecutting": {
     "criteria": {
       "has_stone_types_tuff": "2026-12-06 12:23:49 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/create.palettes/cut_limestone_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-12-13 14:38:09 +0300"
     },
     "done": true
   },
@@ -2232,6 +2310,12 @@
     },
     "done": true
   },
+  "create:recipes/create.palettes/cut_calcite_brick_stairs_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-13 14:40:33 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/light_blue_concrete_powder": {
     "criteria": {
       "has_gravel": "2026-12-06 12:22:18 +0300"
@@ -2334,6 +2418,14 @@
     },
     "done": true
   },
+  "minecraft:husbandry/bred_all_animals": {
+    "criteria": {
+      "minecraft:sheep": "2026-12-13 20:04:13 +0300",
+      "minecraft:cow": "2026-12-13 20:09:01 +0300",
+      "minecraft:chicken": "2026-12-13 15:10:50 +0300"
+    },
+    "done": false
+  },
   "minecraft:recipes/decorations/diorite_wall_from_diorite_stonecutting": {
     "criteria": {
       "has_diorite": "2026-12-09 17:51:08 +0300"
@@ -2379,6 +2471,12 @@
   "minecraft:recipes/transportation/minecart": {
     "criteria": {
       "has_iron_ingot": "2026-12-06 12:02:14 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/create.palettes/limestone_pillar_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-12-13 14:38:09 +0300"
     },
     "done": true
   },
@@ -2676,6 +2774,12 @@
     },
     "done": true
   },
+  "sophisticatedbackpacks:recipes/sophisticatedbackpacks/iron_backpack_from_copper": {
+    "criteria": {
+      "has_copper_backpack": "2026-12-13 13:55:43 +0300"
+    },
+    "done": true
+  },
   "create:recipes/create.base/crafting/materials/rose_quartz": {
     "criteria": {
       "has_item": "2026-12-06 12:14:55 +0300"
@@ -2715,6 +2819,12 @@
   "minecraft:story/upgrade_tools": {
     "criteria": {
       "stone_pickaxe": "2026-12-12 09:34:34 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/create.palettes/polished_cut_calcite_slab_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-13 14:40:33 +0300"
     },
     "done": true
   },
@@ -2928,6 +3038,12 @@
     },
     "done": true
   },
+  "create:recipes/create.palettes/cut_calcite_stairs_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-13 14:40:33 +0300"
+    },
+    "done": true
+  },
   "mcwtrpdoors:recipes/spruce/spruce_blossom_trapdoor": {
     "criteria": {
       "has_plankss": "2026-12-09 20:18:24 +0300"
@@ -2943,6 +3059,18 @@
   "minecraft:recipes/decorations/painting": {
     "criteria": {
       "has_wool": "2026-12-06 11:58:51 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/create.palettes/small_limestone_brick_wall_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-12-13 14:38:09 +0300"
+    },
+    "done": true
+  },
+  "grimoireofgaia:main/ender_eye": {
+    "criteria": {
+      "kill": "2026-12-13 15:13:56 +0300"
     },
     "done": true
   },
@@ -3294,6 +3422,12 @@
     },
     "done": true
   },
+  "create:recipes/create.palettes/polished_cut_calcite_wall_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-13 14:40:33 +0300"
+    },
+    "done": true
+  },
   "create:recipes/create.palettes/copper_bars_from_ingots_copper_stonecutting": {
     "criteria": {
       "has_ingots_copper": "2026-12-12 12:03:27 +0300"
@@ -3342,6 +3476,12 @@
     },
     "done": true
   },
+  "create:recipes/create.palettes/polished_cut_limestone_slab_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-12-13 14:38:09 +0300"
+    },
+    "done": true
+  },
   "create:recipes/create.palettes/polished_cut_asurine_slab": {
     "criteria": {
       "has_polished_cut_asurine": "2026-12-12 15:05:13 +0300"
@@ -3363,6 +3503,12 @@
   "mcwfences:recipes/acacia": {
     "criteria": {
       "has_acacia": "2026-12-06 11:44:55 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/iron_ingot_from_iron_block": {
+    "criteria": {
+      "has_iron_block": "2026-12-13 21:52:09 +0300"
     },
     "done": true
   },
@@ -3489,6 +3635,12 @@
   "ars_nouveau:recipes/ars_nouveau/smooth_sourcestone_to_sourcestone": {
     "criteria": {
       "has_journal": "2026-12-06 11:44:56 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/create.palettes/layered_calcite_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-13 14:40:33 +0300"
     },
     "done": true
   },
@@ -3628,6 +3780,12 @@
     "criteria": {
       "has_dry_bundle": "2026-12-06 11:44:55 +0300",
       "has_dry_bamboo": "2026-12-06 11:44:56 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/create.palettes/layered_limestone_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-12-13 14:38:09 +0300"
     },
     "done": true
   },
@@ -3859,6 +4017,12 @@
     },
     "done": true
   },
+  "create:recipes/create.palettes/polished_cut_limestone_wall_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-12-13 14:38:09 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/misc/stick": {
     "criteria": {
       "has_planks": "2026-12-06 12:22:35 +0300"
@@ -4033,6 +4197,12 @@
     },
     "done": true
   },
+  "create:recipes/create.palettes/cut_calcite_bricks_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-13 14:40:33 +0300"
+    },
+    "done": true
+  },
   "ars_nouveau:recipes/ars_nouveau/purple_archwood_wood": {
     "criteria": {
       "has_journal": "2026-12-06 11:44:55 +0300"
@@ -4196,6 +4366,12 @@
     },
     "done": true
   },
+  "create:recipes/create.palettes/small_limestone_brick_stairs_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-12-13 14:38:09 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/tools/spyglass": {
     "criteria": {
       "has_amethyst_shard": "2026-12-12 08:55:08 +0300"
@@ -4241,6 +4417,12 @@
   "ars_nouveau:recipes/ars_nouveau/item_detector": {
     "criteria": {
       "has_journal": "2026-12-06 11:44:57 +0300"
+    },
+    "done": true
+  },
+  "vampirism:recipes/vampirism/general/blood_grinder": {
+    "criteria": {
+      "has_hopper": "2026-12-13 15:25:22 +0300"
     },
     "done": true
   },
@@ -4356,6 +4538,12 @@
   "minecraft:recipes/building_blocks/sandstone": {
     "criteria": {
       "has_sand": "2026-12-09 17:57:31 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/create.palettes/cut_calcite_brick_wall_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-13 14:40:33 +0300"
     },
     "done": true
   },
@@ -4897,6 +5085,12 @@
     },
     "done": true
   },
+  "sophisticatedbackpacks:recipes/sophisticatedbackpacks/iron_backpack": {
+    "criteria": {
+      "has_backpack": "2026-12-13 13:52:05 +0300"
+    },
+    "done": true
+  },
   "ars_nouveau:recipes/building_blocks/conjuration_essence_to_end_stone": {
     "criteria": {
       "has_journal": "2026-12-06 11:44:56 +0300"
@@ -4981,6 +5175,12 @@
     },
     "done": true
   },
+  "sophisticatedbackpacks:recipes/sophisticatedbackpacks/copper_backpack": {
+    "criteria": {
+      "has_backpack": "2026-12-13 13:52:05 +0300"
+    },
+    "done": true
+  },
   "createbigcannons:recipes/createbigcannons/wrought_iron_cannon_end": {
     "criteria": {
       "has_gunpowder": "2026-12-12 11:24:37 +0300"
@@ -5056,6 +5256,12 @@
   "ars_nouveau:recipes/ars_nouveau/ritual_warping": {
     "criteria": {
       "has_journal": "2026-12-06 11:44:56 +0300"
+    },
+    "done": true
+  },
+  "botania:recipes/botania/ghost_rail": {
+    "criteria": {
+      "has_item": "2026-12-13 16:10:42 +0300"
     },
     "done": true
   },
@@ -5371,6 +5577,12 @@
     },
     "done": true
   },
+  "create:recipes/create.palettes/small_limestone_bricks_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-12-13 14:38:09 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/misc/iron_nugget_from_blasting": {
     "criteria": {
       "has_iron_leggings": "2026-12-09 18:04:07 +0300"
@@ -5614,6 +5826,12 @@
     },
     "done": true
   },
+  "create:recipes/create.palettes/cut_limestone_brick_slab_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-12-13 14:38:09 +0300"
+    },
+    "done": true
+  },
   "create:recipes/create.palettes/polished_cut_granite_stairs_from_stone_types_granite_stonecutting": {
     "criteria": {
       "has_stone_types_granite": "2026-12-06 12:14:20 +0300"
@@ -5650,6 +5868,12 @@
     },
     "done": true
   },
+  "create:recipes/create.palettes/cut_limestone_wall_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-12-13 14:38:09 +0300"
+    },
+    "done": true
+  },
   "mcwbridges:recipes/balustrade_diorite_bridge": {
     "criteria": {
       "has_planks": "2026-12-09 17:51:08 +0300"
@@ -5680,9 +5904,21 @@
     },
     "done": true
   },
+  "create:recipes/create.palettes/polished_cut_calcite_stairs_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-13 14:40:33 +0300"
+    },
+    "done": true
+  },
   "create:recipes/create.palettes/cut_tuff_wall_from_stone_types_tuff_stonecutting": {
     "criteria": {
       "has_stone_types_tuff": "2026-12-06 12:23:49 +0300"
+    },
+    "done": true
+  },
+  "capsule:recipes/tools/capsule": {
+    "criteria": {
+      "has_ender_pearl": "2026-12-13 12:46:05 +0300"
     },
     "done": true
   },
@@ -5887,6 +6123,12 @@
   "biomesoplenty:recipes/redstone/magic_button": {
     "criteria": {
       "has_planks": "2026-12-12 12:40:59 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/create.palettes/cut_calcite_brick_slab_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-13 14:40:33 +0300"
     },
     "done": true
   },
@@ -6148,6 +6390,7 @@
       "bread": "2026-12-06 11:54:53 +0300",
       "melon_slice": "2026-12-12 13:50:28 +0300",
       "golden_carrot": "2026-12-09 19:06:02 +0300",
+      "cooked_chicken": "2026-12-13 19:48:45 +0300",
       "carrot": "2026-12-12 13:54:49 +0300"
     },
     "done": false
@@ -6281,6 +6524,12 @@
   "ars_nouveau:recipes/ars_nouveau/repository": {
     "criteria": {
       "has_journal": "2026-12-06 11:44:56 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/create.palettes/cut_limestone_brick_stairs_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-12-13 14:38:09 +0300"
     },
     "done": true
   },
@@ -6536,6 +6785,18 @@
     },
     "done": true
   },
+  "createbigcannons:recipes/createbigcannons/quickfiring_mechanism": {
+    "criteria": {
+      "has_lever": "2026-12-13 15:15:24 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/create.palettes/cut_calcite_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-13 14:40:33 +0300"
+    },
+    "done": true
+  },
   "mcwtrpdoors:recipes/oak/oak_barred_trapdoor": {
     "criteria": {
       "has_logs": "2026-12-06 12:04:42 +0300"
@@ -6614,6 +6875,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/transportation/activator_rail": {
+    "criteria": {
+      "has_rail": "2026-12-13 16:10:42 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/tools/diamond_shovel": {
     "criteria": {
       "has_diamond": "2026-12-06 12:02:26 +0300"
@@ -6683,6 +6950,12 @@
   "minecraft:recipes/decorations/white_carpet": {
     "criteria": {
       "has_white_wool": "2026-12-06 11:58:51 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/create.palettes/cut_limestone_slab_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-12-13 14:38:09 +0300"
     },
     "done": true
   },
@@ -6767,6 +7040,12 @@
   "mcwroofs:recipes/diorite": {
     "criteria": {
       "has_planks": "2026-12-09 17:51:08 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/anvil": {
+    "criteria": {
+      "has_iron_block": "2026-12-13 21:52:09 +0300"
     },
     "done": true
   },
@@ -7023,6 +7302,12 @@
     },
     "done": true
   },
+  "create:recipes/create.palettes/cut_limestone_brick_wall_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-12-13 14:38:09 +0300"
+    },
+    "done": true
+  },
   "ars_nouveau:recipes/ars_nouveau/enchanting_apparatus": {
     "criteria": {
       "has_journal": "2026-12-06 11:44:56 +0300"
@@ -7050,6 +7335,12 @@
   "botania:main/flower_pickup": {
     "criteria": {
       "flower": "2026-12-09 17:44:29 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/create.palettes/limestone_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-12-13 14:38:09 +0300"
     },
     "done": true
   },
@@ -7092,6 +7383,12 @@
   "ars_nouveau:recipes/ars_nouveau/gilded_sourcestone_basketweave_stone_cutterslab": {
     "criteria": {
       "has_journal": "2026-12-06 11:44:55 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/create.palettes/small_limestone_brick_slab_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-12-13 14:38:09 +0300"
     },
     "done": true
   },
@@ -7152,6 +7449,12 @@
   "cataclysm:root": {
     "criteria": {
       "custom_test_name": "2026-12-06 11:45:18 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/create.palettes/polished_cut_calcite_from_stone_types_calcite_stonecutting": {
+    "criteria": {
+      "has_stone_types_calcite": "2026-12-13 14:40:33 +0300"
     },
     "done": true
   },
@@ -7290,6 +7593,12 @@
   "chunkloaders:recipes/chunkloaders/basic_chunk_loader": {
     "criteria": {
       "recipe_condition": "2026-12-09 19:04:00 +0300"
+    },
+    "done": true
+  },
+  "create:recipes/create.palettes/polished_cut_limestone_stairs_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-12-13 14:38:09 +0300"
     },
     "done": true
   },
@@ -7443,6 +7752,12 @@
     },
     "done": true
   },
+  "create:recipes/create.palettes/cut_limestone_bricks_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-12-13 14:38:09 +0300"
+    },
+    "done": true
+  },
   "mcwbridges:recipes/oak_rail_bridge": {
     "criteria": {
       "has_planks": "2026-12-06 12:22:35 +0300"
@@ -7470,6 +7785,12 @@
   "minecraft:recipes/decorations/nether_brick_fence": {
     "criteria": {
       "has_nether_bricks": "2026-12-09 19:14:32 +0300"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/powered_rail": {
+    "criteria": {
+      "has_rail": "2026-12-13 16:10:42 +0300"
     },
     "done": true
   },
@@ -7569,6 +7890,12 @@
     },
     "done": true
   },
+  "create:recipes/create.palettes/cut_limestone_stairs_from_stone_types_limestone_stonecutting": {
+    "criteria": {
+      "has_stone_types_limestone": "2026-12-13 14:38:09 +0300"
+    },
+    "done": true
+  },
   "minecraft:recipes/redstone/heavy_weighted_pressure_plate": {
     "criteria": {
       "has_iron_ingot": "2026-12-06 12:02:14 +0300"
@@ -7602,6 +7929,12 @@
   "ars_nouveau:recipes/ars_nouveau/smooth_sourcestone_stone_cutterslab": {
     "criteria": {
       "has_journal": "2026-12-06 11:44:56 +0300"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/breed_an_animal": {
+    "criteria": {
+      "bred": "2026-12-13 15:10:50 +0300"
     },
     "done": true
   },
