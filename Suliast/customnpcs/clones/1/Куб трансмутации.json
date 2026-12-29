@@ -1,0 +1,673 @@
+{
+    "ReturnToStart": 1b,
+    "Brain": {
+        "memories": {
+        }
+    },
+    "NpcInv": [
+    ],
+    "BossColor": 0,
+    "PotionEffect": 0,
+    "Size": 5,
+    "stopAndInteract": 0b,
+    "Resistances": {
+        "Arrow": 1.0f,
+        "Explosion": 1.0f,
+        "Knockback": 1.0f,
+        "Melee": 1.0f
+    },
+    "BossBar": 0b,
+    "RespawnTime": 20,
+    "NpcAngrySound": "",
+    "igJobInventory": {
+        "NpcMiscInv": [
+        ]
+    },
+    "ReactsToFire": 0b,
+    "igLines": [
+    ],
+    "IgnoreCobweb": 0b,
+    "PositionOffsetZ": 5.0f,
+    "PositionOffsetY": 5.0f,
+    "PositionOffsetX": 5.0f,
+    "igAvailability": {
+        "AvailabilityQuestId": -1,
+        "AvailabilityScoreboardType": 1,
+        "AvailabilityFactionStance": 0,
+        "AvailabilityScoreboard2Value": 1,
+        "AvailabilityQuest": 0,
+        "AvailabilityDialog4": 0,
+        "AvailabilityScoreboardObjective": "",
+        "AvailabilityDialog3": 0,
+        "AvailabilityQuest2": 0,
+        "AvailabilityQuest3": 0,
+        "AvailabilityScoreboard2Objective": "",
+        "AvailabilityQuest4": 0,
+        "ModRev": 18,
+        "AvailabilityDialog2": 0,
+        "AvailabilityDayTime": 0,
+        "AvailabilityFaction2Id": -1,
+        "AvailabilityScoreboardValue": 1,
+        "AvailabilityFaction": 0,
+        "AvailabilityDialog": 0,
+        "AvailabilityScoreboard2Type": 1,
+        "AvailabilityFaction2": 0,
+        "AvailabilityFactionId": -1,
+        "AvailabilityFaction2Stance": 0,
+        "AvailabilityDialogId": -1,
+        "AvailabilityQuest4Id": -1,
+        "AvailabilityQuest3Id": -1,
+        "AvailabilityQuest2Id": -1,
+        "AvailabilityDialog2Id": -1,
+        "AvailabilityDialog3Id": -1,
+        "AvailabilityDialog4Id": -1,
+        "AvailabilityMinPlayerLevel": 0
+    },
+    "LootMode": 0,
+    "TransformHasAI": 0b,
+    "AttackStrenght": 0,
+    "PersistenceRequired": 0b,
+    "id": "customnpcs:customnpc",
+    "IsStatue": 0b,
+    "MovingPatern": 0,
+    "NpcLines": {
+        "Lines": [
+        ]
+    },
+    "DefendFaction": 0b,
+    "FireIndirect": 0,
+    "NpcVisible": 0,
+    "LinkedNpcName": "",
+    "NpcScenes": {
+        "Scenes": [
+        ]
+    },
+    "HitSound": "minecraft:entity.arrow.hit",
+    "FindShelter": 2,
+    "Air": 300s,
+    "Orientation": 0,
+    "ScriptLanguage": "ECMAScript",
+    "HandItems": [
+        {
+        },
+        {
+        }
+    ],
+    "KnockBack": 0,
+    "TransformHasJob": 0b,
+    "ArmorDropChances": [
+        0.085f,
+        0.085f,
+        0.085f,
+        0.085f
+    ],
+    "BurnInSun": 0b,
+    "TraderSold": {
+        "NpcMiscInv": [
+            {
+                "count": 1,
+                "Slot": 0b,
+                "id": "minecraft:coal"
+            },
+            {
+                "count": 64,
+                "Slot": 3b,
+                "id": "minecraft:coal"
+            },
+            {
+                "count": 1,
+                "Slot": 6b,
+                "id": "minecraft:coal_block"
+            },
+            {
+                "count": 7,
+                "Slot": 9b,
+                "id": "minecraft:coal_block"
+            }
+        ]
+    },
+    "StandingState": 1,
+    "ShowLayers": 1b,
+    "AttackInvisible": 0b,
+    "NpcInteractNPCLines": {
+        "Lines": [
+        ]
+    },
+    "HurtTime": 0s,
+    "WalkingRange": 10,
+    "ShotCount": 1,
+    "neoforge:attachments": {
+        "vampirism:extended_creature": {
+            "max_blood": -1,
+            "poisonousBlood": 0b,
+            "bloodLevel": -1
+        },
+        "mowziesmobs:frozen_data": {
+            "frozenYaw": 0.0f,
+            "frozenWalkAnimSpeed": 0.0f,
+            "freezeProgress": 0.0f,
+            "frozenPitch": 0.0f,
+            "freezeDecayDelay": 0,
+            "prevHasAI": 1b,
+            "frozenYawHead": 0.0f,
+            "frozen": 0b,
+            "frozenWalkAnimPosition": 0.0f,
+            "prevFrozen": 0b,
+            "frozenRenderYawOffset": 0.0f,
+            "frozenSwingProgress": 0.0f
+        },
+        "botania:loonium_drop": {
+        },
+        "mowziesmobs:living_data": {
+        },
+        "mowziesmobs:ability_data": {
+        }
+    },
+    "pDur": 5,
+    "TraderIgnoreDamage": 0b,
+    "AttackRange": 1,
+    "ActiveRange": 32,
+    "NpcKillLines": {
+        "Lines": [
+        ]
+    },
+    "PotionImmune": 0b,
+    "AvoidsSun": 0b,
+    "Texture": "create_sa:textures/entities/brass_cube.png",
+    "NpcJob": 4,
+    "BurstCount": 1,
+    "NpcAttackLines": {
+        "Lines": [
+        ]
+    },
+    "pSpeed": 10,
+    "pArea": 0,
+    "DeathTime": 0s,
+    "pImpact": 0,
+    "MoveState": 0,
+    "pRender3D": 1b,
+    "igCooldown": 10,
+    "Motion": [
+        0.0d,
+        -0.07840000487939061d,
+        0.0d
+    ],
+    "CombatRegen": 0,
+    "NpcsTimers": [
+    ],
+    "MarkovGender": 0,
+    "pEffect": 0,
+    "DistanceToMelee": 0,
+    "NpcStepSound": "",
+    "FireRate": 5,
+    "LeftHanded": 0b,
+    "pEffAmp": 0,
+    "OnGround": 1b,
+    "ImmuneToFire": 0b,
+    "OverlayGlowing": 1b,
+    "NpcKilledLines": {
+        "Lines": [
+        ]
+    },
+    "TraderMarket": "",
+    "igGivingMethod": 0,
+    "Fire": -1s,
+    "ArmorItems": [
+        {
+        },
+        {
+        },
+        {
+        },
+        {
+        }
+    ],
+    "DisablePitch": 0b,
+    "attributes": [
+        {
+            "id": "tensura:max_magicule",
+            "base": 1000.0d
+        },
+        {
+            "id": "manascore_attribute:swim_speed_multiplier",
+            "base": 1.0d
+        },
+        {
+            "id": "minecraft:generic.oxygen_bonus",
+            "base": 0.0d
+        },
+        {
+            "id": "tensura:max_spiritual_health",
+            "base": 40.0d
+        },
+        {
+            "id": "minecraft:generic.jump_strength",
+            "base": 0.41999998688697815d
+        },
+        {
+            "id": "minecraft:generic.flying_speed",
+            "base": 0.5d
+        },
+        {
+            "id": "tensura:melee_dodge_chance",
+            "base": 0.0d
+        },
+        {
+            "id": "minecraft:generic.knockback_resistance",
+            "base": 0.0d
+        },
+        {
+            "id": "minecraft:generic.follow_range",
+            "base": 32.0d
+        },
+        {
+            "id": "caelus:fall_flying",
+            "base": 0.1d
+        },
+        {
+            "id": "minecraft:generic.movement_speed",
+            "base": 0.25d
+        },
+        {
+            "id": "tensura:max_aura",
+            "base": 1000.0d
+        },
+        {
+            "id": "manascore_attribute:lava_speed_multiplier",
+            "base": 1.0d
+        },
+        {
+            "id": "minecraft:generic.max_health",
+            "base": 1.0d
+        },
+        {
+            "id": "minecraft:generic.armor",
+            "base": 0.0d
+        },
+        {
+            "id": "minecraft:generic.attack_damage",
+            "base": 0.0d
+        },
+        {
+            "id": "minecraft:generic.step_height",
+            "base": 0.5d
+        },
+        {
+            "id": "tensura:projectile_dodge_chance",
+            "base": 0.0d
+        }
+    ],
+    "pPhysics": 1b,
+    "TransformHasInv": 0b,
+    "NpcInteractLines": {
+        "Lines": [
+        ]
+    },
+    "HurtByTimestamp": 506,
+    "TraderCurrency": {
+        "NpcMiscInv": [
+            {
+                "count": 1,
+                "Slot": 0b,
+                "id": "minecraft:charcoal"
+            },
+            {
+                "count": 64,
+                "Slot": 3b,
+                "id": "minecraft:charcoal"
+            },
+            {
+                "count": 9,
+                "Slot": 6b,
+                "id": "minecraft:charcoal"
+            },
+            {
+                "count": 63,
+                "Slot": 9b,
+                "id": "minecraft:charcoal"
+            }
+        ]
+    },
+    "pSpin": 0b,
+    "NpcHurtSound": "minecraft:entity.player.hurt",
+    "pTrail": 0,
+    "CreatureType": 0,
+    "Invulnerable": 0b,
+    "TransformHasDisplay": 0b,
+    "NoFallDamage": 0b,
+    "AbsorptionAmount": 0.0f,
+    "TransformHasRole": 0b,
+    "Name": " Куб трансмутации",
+    "FallDistance": 0.0f,
+    "SkinColor": 16777215,
+    "NpcIdleSound": "",
+    "Weapons": [
+    ],
+    "NPCDialogOptions": [
+    ],
+    "AggroRange": 16,
+    "DirectLOS": 1b,
+    "HealthRegen": 1,
+    "HandDropChances": [
+        0.085f,
+        0.085f
+    ],
+    "NpcModelData": {
+        "CustomSkinUrl": "",
+        "BodyConfig": {
+            "NotShared": 0b,
+            "ScaleZ": 1.0f,
+            "TransZ": 0.0f,
+            "TransY": 0.0f,
+            "TransX": 0.0f,
+            "ScaleY": 1.0f,
+            "ScaleX": 1.0f
+        },
+        "MoveAnimation": 16,
+        "EntityName": "create_sa:brass_cube_r",
+        "Legs2Config": {
+            "NotShared": 0b,
+            "ScaleZ": 1.0f,
+            "TransZ": 0.0f,
+            "TransY": 0.0f,
+            "TransX": 0.0f,
+            "ScaleY": 1.0f,
+            "ScaleX": 1.0f
+        },
+        "SimpleRender": 1b,
+        "ArmsConfig": {
+            "NotShared": 0b,
+            "ScaleZ": 1.0f,
+            "TransZ": 0.0f,
+            "TransY": 0.0f,
+            "TransX": 0.0f,
+            "ScaleY": 1.0f,
+            "ScaleX": 1.0f
+        },
+        "ExtraData": {
+        },
+        "HeadConfig": {
+            "NotShared": 0b,
+            "ScaleZ": 1.0f,
+            "TransZ": 0.0f,
+            "TransY": 0.0f,
+            "TransX": 0.0f,
+            "ScaleY": 1.0f,
+            "ScaleX": 1.0f
+        },
+        "LegsConfig": {
+            "NotShared": 0b,
+            "ScaleZ": 1.0f,
+            "TransZ": 0.0f,
+            "TransY": 0.0f,
+            "TransX": 0.0f,
+            "ScaleY": 1.0f,
+            "ScaleX": 1.0f
+        },
+        "Arms2Config": {
+            "NotShared": 0b,
+            "ScaleZ": 1.0f,
+            "TransZ": 0.0f,
+            "TransY": 0.0f,
+            "TransX": 0.0f,
+            "ScaleY": 1.0f,
+            "ScaleX": 1.0f
+        },
+        "Parts": [
+        ],
+        "NewParts": [
+        ],
+        "WingMode": 0,
+        "DisplayName": "",
+        "Animation": 0,
+        "ModelType": 0,
+        "LastEdited": 1798360328085L
+    },
+    "NeoForgeData": {
+        "cnpcmarkdata": {
+            "marks": [
+            ]
+        }
+    },
+    "igCooldownType": 2,
+    "VisibleAvailability": {
+        "AvailabilityQuestId": -1,
+        "AvailabilityScoreboardType": 1,
+        "AvailabilityFactionStance": 0,
+        "AvailabilityScoreboard2Value": 1,
+        "AvailabilityQuest": 0,
+        "AvailabilityDialog4": 0,
+        "AvailabilityScoreboardObjective": "",
+        "AvailabilityDialog3": 0,
+        "AvailabilityQuest2": 0,
+        "AvailabilityQuest3": 0,
+        "AvailabilityScoreboard2Objective": "",
+        "AvailabilityQuest4": 0,
+        "ModRev": 18,
+        "AvailabilityDialog2": 0,
+        "AvailabilityDayTime": 0,
+        "AvailabilityFaction2Id": -1,
+        "AvailabilityScoreboardValue": 1,
+        "AvailabilityFaction": 0,
+        "AvailabilityDialog": 0,
+        "AvailabilityScoreboard2Type": 1,
+        "AvailabilityFaction2": 0,
+        "AvailabilityFactionId": -1,
+        "AvailabilityFaction2Stance": 0,
+        "AvailabilityDialogId": -1,
+        "AvailabilityQuest4Id": -1,
+        "AvailabilityQuest3Id": -1,
+        "AvailabilityQuest2Id": -1,
+        "AvailabilityDialog2Id": -1,
+        "AvailabilityDialog3Id": -1,
+        "AvailabilityDialog4Id": -1,
+        "AvailabilityMinPlayerLevel": 0
+    },
+    "minDelay": 20,
+    "DoorInteract": 2,
+    "MoveSpeed": 5,
+    "TransformEditingModus": 0b,
+    "UsingSkinUrl": 0b,
+    "SkinUrl": "",
+    "CanSwim": 0b,
+    "TraderIgnoreNBT": 0b,
+    "GroundSound": "minecraft:block.stone.break",
+    "MountControl": 0b,
+    "MaxHealth": 1,
+    "HideBodyWhenKilled": 0b,
+    "AttackSpeed": 1,
+    "PotionDuration": 5,
+    "maxDelay": 40,
+    "ScriptEnabled": 0b,
+    "Role": 1,
+    "DropChance": [
+        {
+            "Integer": 100.0f,
+            "Slot": 0
+        },
+        {
+            "Integer": 100.0f,
+            "Slot": 1
+        },
+        {
+            "Integer": 100.0f,
+            "Slot": 2
+        },
+        {
+            "Integer": 100.0f,
+            "Slot": 3
+        },
+        {
+            "Integer": 100.0f,
+            "Slot": 4
+        },
+        {
+            "Integer": 100.0f,
+            "Slot": 5
+        },
+        {
+            "Integer": 100.0f,
+            "Slot": 6
+        },
+        {
+            "Integer": 100.0f,
+            "Slot": 7
+        },
+        {
+            "Integer": 100.0f,
+            "Slot": 8
+        }
+    ],
+    "FactionPoints": {
+        "DecreaseFaction1Points": 0b,
+        "OptionFaction2Points": 100,
+        "OptionFactions1": -1,
+        "OptionFactions2": -1,
+        "OptionFaction1Points": 100,
+        "DecreaseFaction2Points": 0b
+    },
+    "pDamage": 4,
+    "KilledTime": 0L,
+    "AimWhileShooting": 0b,
+    "CanPickUpLoot": 0b,
+    "AttackOtherFactions": 0b,
+    "CanDrown": 1b,
+    "pSize": 5,
+    "CanSprint": 0b,
+    "CanLeap": 0b,
+    "TransformIsActive": 0b,
+    "MovingState": 0,
+    "MovingPos": 0,
+    "PotionAmp": 0,
+    "OnAttack": 3,
+    "FallFlying": 0b,
+    "MaxExp": 0,
+    "OrderedLines": 0b,
+    "PortalCooldown": 0,
+    "pGlows": 0b,
+    "TransformHasAdvanced": 0b,
+    "TransformHasStats": 0b,
+    "MovementType": 0,
+    "FiringSound": "minecraft:entity.arrow.shoot",
+    "ModRev": 18,
+    "Accuracy": 60,
+    "MinExp": 0,
+    "Armor": [
+    ],
+    "CloakTexture": "",
+    "GlowTexture": "",
+    "MaxFiringRange": 15,
+    "pXlr8": 0b,
+    "MarkovGeneratorId": 6,
+    "ItemGiverId": 0,
+    "Scripts": [
+    ],
+    "Health": 1.0f,
+    "pStick": 0b,
+    "MovingPause": 1b,
+    "NpcDeathSound": "minecraft:entity.player.hurt",
+    "FactionID": 3,
+    "Title": "",
+    "TotalTicksAlive": 14250L,
+    "Rotation": [
+        0.0f,
+        0.0f
+    ],
+    "ShowName": 0,
+    "npcInteracting": 1b,
+    "AvoidsWater": 0b,
+    "NoLivingAnimation": 0b,
+    "ManasCoreStorage": {
+        "manascore_registry_storage": [
+            {
+                "severance": 0.0f,
+                "meatShield": 0b,
+                "cameraShakeLevel": 0.0f,
+                "ignorePainNull": 0b,
+                "lockedXRot": 0.0f,
+                "lockedYRot": 0.0f,
+                "onBlackFlame": 0b,
+                "manascore_registry_storage_id": "tensura:effect_storage",
+                "severanceRemove": 0,
+                "cameraShakeDuration": 0
+            },
+            {
+                "sleepMode": -1,
+                "manascore_registry_storage_id": "tensura:existence_storage",
+                "blessed": 0b,
+                "skipEPDrop": 0b,
+                "originalAlignment": "DEFAULT",
+                "aura": 1000.0d,
+                "trueHero": 0b,
+                "heroEgg": 0b,
+                "spiritualHealth": 40.0d,
+                "spiritualForm": 0b,
+                "hasHarvestGift": 0b,
+                "spawnType": "NATURAL",
+                "demonLordSeed": 0b,
+                "trueDemonLord": 0b,
+                "neutralList": [
+                ],
+                "gainedEP": 0.0d,
+                "magicule": 1000.0d,
+                "summonedSecond": 0,
+                "harvestTick": 0,
+                "alignment": "DEFAULT",
+                "soulPoint": 0,
+                "humanKill": 0,
+                "nameable": 0b
+            },
+            {
+                "colossusWon": 0b,
+                "manascore_registry_storage_id": "tensura:spirit_storage",
+                "cooldown": 0,
+                "colossusStarted": 0b,
+                "spiritList": [
+                    {
+                        "spirit0": 0
+                    },
+                    {
+                        "spirit1": 0
+                    },
+                    {
+                        "spirit2": 0
+                    },
+                    {
+                        "spirit3": 0
+                    },
+                    {
+                        "spirit4": 0
+                    },
+                    {
+                        "spirit5": 0
+                    },
+                    {
+                        "spirit6": 0
+                    },
+                    {
+                        "spirit7": 0
+                    },
+                    {
+                        "spirit8": 0
+                    }
+                ],
+                "colossusPassed": 0b
+            },
+            {
+                "skills": [
+                ],
+                "manascore_registry_storage_id": "manascore_skill:skill_storage"
+            },
+            {
+                "lavaPoint": 0.0d,
+                "manascore_registry_storage_id": "tensura:ability_storage",
+                "active": 0,
+                "waterPoint": 0.0d
+            },
+            {
+                "manascore_registry_storage_id": "manascore_race:race_storage"
+            }
+        ]
+    },
+    "SpawnCycle": 0
+}
